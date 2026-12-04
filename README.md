@@ -120,5 +120,25 @@ If you have an excel file including x, y coordinate values, and probability fiel
 *Dr. Ali POLAT (2021)*\
 ali.polat@afad.gov.tr
 
-### Cite this article
-Polat, A. An innovative, fast method for landslide susceptibility mapping using GIS-based LSAT toolbox. Environ Earth Sci 80, 217 (2021). https://doi.org/10.1007/s12665-021-09511-y
+## Citation
+
+If you use LSAT in your research, please cite the following article:
+
+> Polat, A. (2021). An innovative, fast method for landslide susceptibility mapping
+> using GIS-based LSAT toolbox. *Environmental Earth Sciences*, 80(6), 217.
+> https://doi.org/10.1007/s12665-021-09511-y
+
+**BibTeX**
+
+```bibtex
+@article{Polat2021LSAT,
+  author  = {Polat, Ali},
+  title   = {An innovative, fast method for landslide susceptibility mapping using GIS-based LSAT toolbox},
+  journal = {Environmental Earth Sciences},
+  year    = {2021},
+  volume  = {80},
+  number  = {6},
+  pages   = {217},
+  doi     = {10.1007/s12665-021-09511-y}
+}
+```
