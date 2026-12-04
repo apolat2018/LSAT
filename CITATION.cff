@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "Landslide Susceptibility Assessment Tool (LSAT)"
+type: software
+authors:
+  - family-names: Polat
+    given-names: Ali
+    affiliation: "Disaster and Emergency Management Authority (AFAD), Türkiye"
+    orcid: "https://orcid.org/0000-0002-9147-3633"
+repository-code: "https://github.com/apolat2018/Landslide-Susceptibility-Assessment-Tool"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Polat
+      given-names: Ali
+      orcid: "https://orcid.org/0000-0002-9147-3633"
+  title: "An innovative, fast method for landslide susceptibility mapping using GIS-based LSAT toolbox"
+  journal: "Environmental Earth Sciences"
+  year: 2021
+  volume: 80
+  issue: 6
+  start: 217
+  doi: "10.1007/s12665-021-09511-y"
